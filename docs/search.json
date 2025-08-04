@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Demo",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2\n\n\nTesting for text\n\nprint(\"hello\")\n\n[1] \"hello\""
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "workingpapers_tab.html",
     "href": "workingpapers_tab.html",
     "title": "Working Papers",
@@ -26,5 +12,19 @@
     "title": "Working Papers",
     "section": "Title (done by two ##)",
     "text": "Title (done by two ##)\n###Subtitle ?"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Demo",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2\n\n\nTesting for text\n\nprint(\"hello\")\n\n[1] \"hello\""
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   }
 ]
