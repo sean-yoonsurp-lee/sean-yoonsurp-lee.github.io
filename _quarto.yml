@@ -3,12 +3,13 @@ project:
   output-dir: docs
 
 website:
-  title: "Demo"
+  title: "Sean Lee|Economics & Data"
   navbar:
     left:
-      - href: index.qmd
+      - href: index.qmd #do not delete this ever. this is the main page
         text: Home
       - about.qmd
+      - workingpapers_tab.qmd
 
 format:
   html:
